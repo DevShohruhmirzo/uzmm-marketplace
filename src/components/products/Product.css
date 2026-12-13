@@ -1,0 +1,120 @@
+.product{
+    width: 85%;
+    margin-top: 30px;
+    height: auto;
+
+}
+.prod__main{
+    height: 100%;
+    height: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.prod__card{
+    width: 243px;
+    height: 470px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.prod__card:hover {
+    box-shadow: 1px 1px 9px 1px rgb(210, 210,210);
+}
+.img__card {
+    width: 232px;
+    height: 309px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+
+}
+.img__card img{
+    width: 100%;
+    transition: 0.5s ;
+    cursor: pointer;
+}
+.text__card {
+    width: 232px;
+    height: 156px;
+    margin: 0 auto;
+
+    padding-top: 8px;
+    line-height: 19px;
+}
+.text__card h3{
+    color: #7f4dff;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: Montserrat;
+}
+.text__card h4{
+    font-size: 15px;
+    color: #7E818C;
+
+}
+mark {
+    padding: 2px;
+    font-size: 15px;
+    color: #1f1f26;
+    border-radius: 5px;
+
+}
+.text__card p{
+    font-size: 13px;
+    height: 35px;
+    color: #1f2026;
+
+    overflow: hidden;
+}
+.cdd {
+    opacity: 0.8;
+    font-size: 14px;
+    color: #7e818c;
+    margin-top: -2px;
+    position: absolute;
+}
+.star{
+    font-size: 12px;
+    color: #7e818c;
+}
+.card__btnP{
+    width: 224px;
+    height: 32px;
+    background: #7000ff;
+    color: #fff;
+    font-size: 14px;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+   margin-top: 5px;
+}
+.p_icon{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #fff;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    text-align: center;
+    padding-top: 5px;   
+}
+.p_icon svg{
+    font-size: 20px;
+}
+.prod__card:hover .img__card img{
+    transform: scale(1.03);
+}

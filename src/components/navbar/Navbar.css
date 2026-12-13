@@ -1,0 +1,143 @@
+@import url(https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+nav {
+    height: 120px;
+
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+  }
+a {
+  color: #1F2026;
+  text-decoration: none;
+}
+  .nav__top {
+    width: 100%;
+    height: 42px;
+  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #683fed;
+    font-family: Montserrat;
+  }
+  .nav__btn {
+    width: 120px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #E5E5FF;
+    border: none;
+    color: #7F4DFF;
+    font-weight: 500;
+    font-size: 16px;
+    border-radius: 5px;
+  }   
+  
+  .search{
+      width: 527px;
+      height: 40px;
+      border: 1px solid gray;
+      border-radius: 5px;
+      display: flex;
+      overflow: hidden;
+  }
+  .search input{
+      width: 100%;
+      height: 40px;
+      flex: 1;
+      outline: none;
+      border: none;
+      text-indent: 15px;
+      font-size: 15px;
+  }
+  .search span{
+      width: 80px;
+      height: 40px;
+      background: #EDEFF2;
+      color: #4D4F59;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      border-radius: 0px 5px 5px 0px;
+      border: none;
+  }
+  
+  .nav__icon{
+      width: 87px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border-radius: 5px;
+      font-size: 14px;
+      color: #1F2026;
+  }
+  .nav__icon1{
+      width: 124px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border-radius: 5px;
+       font-size: 14px;
+       color: #1F2026;
+  }
+  .nav__icon2{
+      width: 86px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border-radius: 5px;
+       font-size: 14px;
+       color: #1F2026;
+  }
+  .nav__icon:hover{
+        background: #dddee0;
+  }
+  .nav__icon1:hover{
+        background: #dddee0;
+  }
+  .nav__icon2:hover{
+        background: #dddee0;
+  }
+  .nav__icon svg{
+      font-size: 21px;
+  }
+  .nav__icon1 svg{
+      font-size: 21px;
+  }
+  .nav__icon2 svg{
+      font-size: 21px;
+  }
+  .nav__bottom {
+    width: 100%;
+    height: 60px;
+    gap: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+.nav__bottom a{
+  color: #4D4F59;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.nav__bottom a:nth-child(1) {
+  font-size: 13px;
+  font-weight: bold;
+}

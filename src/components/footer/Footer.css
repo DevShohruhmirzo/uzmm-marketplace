@@ -1,0 +1,87 @@
+.footer {
+    height: 400px;
+
+    margin-top: 50px;
+}
+.footer-top{
+    display: flex;
+    justify-content: start;
+    gap: 200px;
+}
+.footer-card {
+    
+}
+.footer-card-text-one {
+    color: #1f2026;
+    font-size: 14px;
+    font-weight: 555;
+
+}
+.footer-card-text {
+    color: #737473;
+    font-size: 13px;
+    margin-top: 20px;
+}
+.logox-logo{
+    width: 36px;
+    height: 36px;
+    
+}
+.google {
+    width: 24px;
+    height: 24px;
+}
+.footer-card-top{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.footer-card-text {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.footer-card-textss {
+    font-size: 14px;
+    color: #000;
+    display: flex;
+    align-items: center;
+}
+
+.logox {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logox-logo {
+    border-radius: 20%;
+}
+.footer-hr {
+    margin-top: 80px;
+    color: #1f2026;
+}
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 15px;
+}
+.footer-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.footer-texts{
+    font-size: 11px;
+    color: #7e818c;
+}
+.footer-card-text-ones{
+    color: #1f2026;
+    font-size: 14px;
+    font-weight: 550;
+    margin-top: 30px;
+}

@@ -1,0 +1,29 @@
+.catalog {
+    margin-top: 16px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.catalog__box {
+    width: 301px;
+    height: 60px;
+    background: #efefef;
+    border-radius: 18px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    color: #1f2026;
+    font-size: 14px;
+}
+.catalog__box img{
+    width: 40px;
+    height: 40px;
+}
+.catalog__box:hover {
+    transition: 0.2s ease;
+    background-color: #d5d8de;
+    cursor: pointer;
+}
